@@ -1,0 +1,10 @@
+Flask
+mysql-connector-python
+tensorflow
+numpy
+Pillow
+gunicorn
+python-dotenv
+scipy
+h5py
+Werkzeug

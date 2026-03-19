@@ -1,0 +1,28 @@
+# Bỏ qua các file biên dịch của Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Bỏ qua môi trường ảo
+venv/
+env/
+.env
+
+# Bỏ qua ảnh người dùng upload test
+src/backend/uploads/*
+!src/backend/uploads/.gitkeep
+
+# Bỏ qua file trọng số Model và Dataset
+*.h5
+*.hdf5
+dataset/
+data/
+
+# Bỏ qua file rác của hệ điều hành
+.DS_Store
+Thumbs.db
+
+# Bỏ qua các file socket và control của Gunicorn/Nginx
+*.ctl
+*.sock
